@@ -1,0 +1,108 @@
+{
+  "Arachides": [
+    "arachide", "arachides", "cacahuete", "cacahuetes", "cacahuète", "cacahuètes",
+    "peanut", "peanuts", "peanut butter", "beurre de cacahuete", "beurre de cacahuète",
+    "beurre d'arachide", "huile d'arachide", "peanut oil", "groundnut", "groundnuts",
+    "pate d'arachide", "pâte d'arachide", "satay",
+    "فول سوداني", "كاوكاو", "زبدة الفول السوداني"
+  ],
+  "Lait": [
+    "lait", "milk", "lait en poudre", "milk powder", "lait ecreme", "lait écrémé",
+    "skimmed milk", "whole milk", "lait entier", "lait concentre", "lait concentré",
+    "condensed milk", "beurre", "butter", "creme", "crème", "cream", "creme fraiche",
+    "crème fraîche", "heavy cream", "fromage", "cheese", "mozzarella", "parmesan",
+    "parmigiano", "cheddar", "emmental", "gruyere", "gruyère", "feta", "burrata",
+    "raclette", "ricotta", "mascarpone", "gorgonzola", "roquefort", "brie",
+    "camembert", "gouda", "comte", "comté", "goat cheese", "fromage de chevre",
+    "fromage de chèvre", "yaourt", "yogurt", "yoghurt", "whey", "lactoserum",
+    "lactosérum", "caseine", "caséine", "casein", "lactose", "ghee", "smen",
+    "kefir", "kéfir", "baburre", "babeurre", "buttermilk", "leben", "lben", "raib",
+    "حليب", "لبن", "زبدة", "جبن", "كريمة", "ياغورت", "لاكتوز"
+  ],
+  "Œufs": [
+    "oeuf", "oeufs", "œuf", "œufs", "egg", "eggs", "egg white", "egg yolk",
+    "blanc d'oeuf", "blanc d'œuf", "jaune d'oeuf", "jaune d'œuf",
+    "mayonnaise", "mayo", "aioli", "aïoli", "albumine", "albumin", "meringue",
+    "omelette", "frittata", "oeuf poche", "œuf poché", "oeuf mollet", "œuf mollet",
+    "بيض", "صفار البيض", "بياض البيض", "مايونيز"
+  ],
+  "Blé / céréales contenant du gluten": [
+    "ble", "blé", "wheat", "farine de ble", "farine de blé", "wheat flour",
+    "farine", "flour", "gluten", "orge", "barley", "seigle", "rye", "avoine",
+    "oats", "oat", "epeautre", "épeautre", "spelt", "kamut", "triticale",
+    "semoule", "semoule de ble", "semoule de blé", "semolina", "couscous",
+    "boulgour", "bulgur", "seitan", "chapelure", "breadcrumbs", "panko",
+    "pain", "bread", "baguette", "malt", "ble dur", "blé dur", "durum wheat",
+    "قمح", "غلوتين", "شعير", "شوفان", "دقيق القمح", "سميد", "خبز", "كسكس"
+  ],
+  "Soja": [
+    "soja", "soya", "soy", "soybean", "soybeans", "tofu", "sauce soja",
+    "sauce au soja", "soy sauce", "tamari", "edamame", "miso", "tempeh",
+    "lecithine de soja", "lécithine de soja", "soy lecithin", "teriyaki",
+    "shoyu", "صويا", "صلصة الصويا", "توفو", "ميسو"
+  ],
+  "Fruits à coque": [
+    "amande", "amandes", "almond", "almonds", "pate d'amande", "pâte d'amande",
+    "marzipan", "massepain", "noisette", "noisettes", "hazelnut", "hazelnuts",
+    "noix", "walnut", "walnuts", "cajou", "noix de cajou", "cashew", "cashews",
+    "pistache", "pistaches", "pistachio", "pistachios", "noix de pecan",
+    "noix de pécan", "pecan", "pecans", "macadamia", "noix du bresil",
+    "noix du brésil", "brazil nut", "brazil nuts", "pignon", "pignons",
+    "pignons de pin", "pine nut", "pine nuts", "praline", "praliné", "gianduja",
+    "chataigne", "châtaigne", "chestnut", "fruits a coque", "fruits à coque",
+    "tree nut", "tree nuts",
+    "لوز", "بندق", "جوز", "كاجو", "فستق", "مكسرات"
+  ],
+  "Poissons": [
+    "poisson", "poissons", "fish", "saumon", "salmon", "thon", "tuna",
+    "anchois", "anchovy", "anchovies", "cabillaud", "cod", "sardine", "sardines",
+    "dorade", "daurade", "bar", "loup de mer", "sea bass", "maquereau", "mackerel",
+    "truite", "trout", "sole", "merlan", "merlu", "hake", "espadon", "swordfish",
+    "colin", "hareng", "herring", "sauce de poisson", "fish sauce", "nuoc mam",
+    "surimi", "caviar", "oeufs de poisson", "œufs de poisson", "botarga", "poutargue",
+    "سمك", "أسماك", "سلمون", "تونة", "سردين", "أنشوفة"
+  ],
+  "Crustacés": [
+    "crustace", "crustacé", "crustaces", "crustacés", "crustacean", "crustaceans",
+    "crevette", "crevettes", "shrimp", "shrimps", "prawn", "prawns", "gambas",
+    "crabe", "crab", "homard", "lobster", "langouste", "langoustine",
+    "ecrevisse", "écrevisse", "crayfish", "scampi", "krill",
+    "قشريات", "روبيان", "قريدس", "جمبري", "سرطان البحر", "كركند"
+  ],
+  "Mollusques": [
+    "mollusque", "mollusques", "mollusc", "molluscs", "mollusk",
+    "moule", "moules", "mussel", "mussels", "huitre", "huître", "huitres", "huîtres",
+    "oyster", "oysters", "calamar", "calamars", "calmar", "squid", "seiche",
+    "cuttlefish", "poulpe", "octopus", "palourde", "palourdes", "clam", "clams",
+    "coque", "coques", "escargot", "escargots", "scallop", "scallops",
+    "saint-jacques", "noix de saint-jacques", "bulot", "bigorneau",
+    "رخويات", "محار", "كالامار", "حبار", "أخطبوط", "بلح البحر"
+  ],
+  "Sésame": [
+    "sesame", "sésame", "graine de sesame", "graines de sésame", "sesame seed",
+    "sesame seeds", "tahini", "tahin", "tahina", "huile de sesame",
+    "huile de sésame", "sesame oil", "gomasio", "halva", "halwa", "zaatar",
+    "سمسم", "جنجلان", "طحينة", "زيت السمسم", "حلاوة طحينية"
+  ],
+  "Moutarde": [
+    "moutarde", "mustard", "graine de moutarde", "graines de moutarde",
+    "mustard seed", "mustard seeds", "moutarde de dijon", "dijon mustard",
+    "خردل", "بذور الخردل", "صلصة الخردل"
+  ],
+  "Céleri": [
+    "celeri", "céleri", "celery", "celeriac", "celeri-rave", "céleri-rave",
+    "sel de celeri", "sel de céleri", "celery salt", "branche de celeri",
+    "branche de céleri", "كرفس", "ملح الكرفس"
+  ],
+  "Lupin": [
+    "lupin", "lupine", "lupin flour", "farine de lupin", "graine de lupin",
+    "graines de lupin", "lupin seed", "ترمس", "دقيق الترمس"
+  ],
+  "Sulfites": [
+    "sulfite", "sulfites", "sulphite", "sulphites", "dioxyde de soufre",
+    "sulfur dioxide", "sulphur dioxide", "anhydride sulfureux",
+    "bisulfite", "metabisulfite", "métabisulfite",
+    "e220", "e221", "e222", "e223", "e224", "e225", "e226", "e227", "e228",
+    "كبريتيت", "ثاني أكسيد الكبريت"
+  ]
+}

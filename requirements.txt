@@ -1,0 +1,16 @@
+# Dépendances principales AllergyFinder AI (compatibles Windows, Python 3.12 et Python 3.15)
+streamlit>=1.40,<2
+requests>=2.32,<3
+folium>=0.17,<2
+beautifulsoup4>=4.12,<5
+PyMuPDF>=1.24.10,<2
+# spaCy est optionnel à l'exécution : repli automatique regex si blis/DLL est bloqué sous Windows
+spacy>=3.8,<4
+pandas>=2.2,<4
+numpy>=1.26,<3
+plotly>=5.22,<8
+pytest>=8.0,<10
+Pillow>=10.0,<14
+
+# OCR optionnel pour les menus en image (nécessite également le binaire système Tesseract)
+# pytesseract>=0.3.10,<1

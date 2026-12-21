@@ -1,0 +1,18 @@
+[
+  {"text": "Pizza mozzarella, tomate et basilic.", "expected": ["Lait"]},
+  {"text": "Cacahuètes grillées et œufs pochés.", "expected": ["Arachides", "Œufs"]},
+  {"text": "Salade de carottes, cumin, huile d'olive.", "expected": []},
+  {"text": "Pain au blé, moutarde de Dijon et graines de sésame.", "expected": ["Blé / céréales contenant du gluten", "Moutarde", "Sésame"]},
+  {"text": "Saumon fumé et gambas poêlées.", "expected": ["Poissons", "Crustacés"]},
+  {"text": "Moules marinières, céleri et sauce soja.", "expected": ["Mollusques", "Céleri", "Soja"]},
+  {"text": "Farine de lupin et poudre d'amandes.", "expected": ["Lupin", "Fruits à coque"]},
+  {"text": "May contain traces of milk and peanuts.", "expected": ["Lait", "Arachides"]},
+  {"text": "Sans lait ni gluten annoncé.", "expected": ["Lait", "Blé / céréales contenant du gluten"]},
+  {"text": "Lait de coco et beurre de cacao.", "expected": []},
+  {"text": "E220 et métabisulfite de sodium.", "expected": ["Sulfites"]},
+  {"text": "Sandwich mozarella et emmental.", "expected": ["Lait"]},
+  {"text": "Apple, peanut butter and oats.", "expected": ["Arachides", "Blé / céréales contenant du gluten"]},
+  {"text": "سلطة مع الجبن والسمسم", "expected": ["Lait", "Sésame"]},
+  {"text": "خبز بالقمح والبيض", "expected": ["Blé / céréales contenant du gluten", "Œufs"]},
+  {"text": "سمك السلمون مع الروبيان", "expected": ["Poissons", "Crustacés"]}
+]

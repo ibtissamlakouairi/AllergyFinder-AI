@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin:0; font-family:"Poppins",system-ui,-apple-system,sans-serif; color:#202A25; background:transparent; }
+button {
+  border:1.5px solid #103D32; border-radius:10px; background:#FFFFFF; color:#103D32;
+  padding:10px 18px; font-size:13.5px; font-weight:600; cursor:pointer;
+  transition:all .2s ease; box-shadow:0 2px 8px rgba(16,61,50,0.08);
+  display:inline-flex; align-items:center; gap:8px;
+}
+button:hover { background:#103D32; color:#F8F5ED; border-color:#103D32; box-shadow:0 4px 12px rgba(16,61,50,0.18); }
+button:focus-visible { outline:2px solid #C5A46D; outline-offset:3px; }
+button:disabled { opacity:.6; cursor:wait; }
+#status { font-size:12px; margin:7px 0 0; line-height:1.4; color:#5A6560; }
+</style>
+</head>
+<body>
+<button id="locate" type="button">◎ Utiliser ma position GPS</button>
+<p id="status" role="status" aria-live="polite">Autorisation demandée par votre navigateur. Aucune donnée GPS n’est partagée sans recherche.</p>
+<script>
+const send = (type, data = {}) => window.parent.postMessage(
+  {isStreamlitMessage:true, type, ...data}, "*");
+const btn = document.getElementById("locate");
+const status = document.getElementById("status");
+function resize(){send("streamlit:setFrameHeight",{height:Math.ceil(document.body.scrollHeight)+8});}
+function finish(value, msg){
+  btn.disabled=false;
+  status.textContent=msg;
+  resize();
+  send("streamlit:setComponentValue",{value, dataType:"json"});
+}
+window.addEventListener("message", event=>{
+  if(event.source !== window.parent) return;
+  if(event.data?.type === "streamlit:render") resize();
+});
+send("streamlit:componentReady",{apiVersion:1});
+resize();
+btn.addEventListener("click",()=>{
+  const requestId=Date.now();
+  if(!navigator.geolocation){
+    finish({ok:false, request_id:requestId, error:"Géolocalisation indisponible dans ce navigateur."},"Utilisez la recherche par ville.");
+    return;
+  }
+  btn.disabled=true;
+  status.textContent="Localisation en cours…";
+  resize();
+  navigator.geolocation.getCurrentPosition(
+    pos=>finish({ok:true, request_id:requestId, latitude:pos.coords.latitude,
+      longitude:pos.coords.longitude, accuracy:Math.round(pos.coords.accuracy || 0)},
+      "Position reçue (±" + Math.round(pos.coords.accuracy || 0) + " m)."),
+    err=>finish({ok:false, request_id:requestId, error:err.code===1?
+      "Autorisation GPS refusée ou bloquée par le navigateur.":
+      "Position GPS indisponible ou délai dépassé."},"Position indisponible. Utilisez la recherche par ville."),
+    {enableHighAccuracy:false, timeout:12000, maximumAge:60000}
+  );
+});
+</script>
+</body>
+</html>

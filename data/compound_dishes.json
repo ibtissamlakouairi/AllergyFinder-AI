@@ -1,0 +1,183 @@
+{
+  "_comment": "Ingrédients potentiels estimés à partir de plats ou préparations composés. Ces estimations NE sont PAS des ingrédients explicitement déclarés sur le menu.",
+  "pesto": {
+    "allergens": ["Lait", "Fruits à coque"],
+    "note": "Recette classique souvent à base de parmesan et pignons/noix de cajou."
+  },
+  "bechamel": {
+    "allergens": ["Lait", "Blé / céréales contenant du gluten"],
+    "note": "Sauce classique à base de beurre, lait et farine de blé."
+  },
+  "béchamel": {
+    "allergens": ["Lait", "Blé / céréales contenant du gluten"],
+    "note": "Sauce classique à base de beurre, lait et farine de blé."
+  },
+  "carbonara": {
+    "allergens": ["Œufs", "Lait", "Blé / céréales contenant du gluten"],
+    "note": "Préparation classique contenant souvent pâtes, œufs et fromage."
+  },
+  "bolognaise": {
+    "allergens": ["Céleri"],
+    "note": "Souvent préparée avec céleri (mirepoix), à confirmer."
+  },
+  "bolognese": {
+    "allergens": ["Céleri"],
+    "note": "Souvent préparée avec céleri, à confirmer."
+  },
+  "lasagne": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait"],
+    "note": "Généralement composée de pâtes de blé, béchamel et fromage."
+  },
+  "lasagna": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait"],
+    "note": "Généralement composée de pâtes de blé, béchamel et fromage."
+  },
+  "pates": {
+    "allergens": ["Blé / céréales contenant du gluten"],
+    "note": "Les pâtes traditionnelles sont généralement au blé (sauf mention sans gluten)."
+  },
+  "pâtes": {
+    "allergens": ["Blé / céréales contenant du gluten"],
+    "note": "Les pâtes traditionnelles sont généralement au blé (sauf mention sans gluten)."
+  },
+  "pasta": {
+    "allergens": ["Blé / céréales contenant du gluten"],
+    "note": "Les pâtes traditionnelles sont généralement au blé."
+  },
+  "spaghetti": {
+    "allergens": ["Blé / céréales contenant du gluten"],
+    "note": "Généralement préparés à partir de semoule de blé dur."
+  },
+  "tagliatelle": {
+    "allergens": ["Blé / céréales contenant du gluten", "Œufs"],
+    "note": "Pâtes souvent aux œufs et blé."
+  },
+  "ravioli": {
+    "allergens": ["Blé / céréales contenant du gluten", "Œufs"],
+    "note": "Pâtes farcies contenant fréquemment blé et œufs."
+  },
+  "pizza": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait"],
+    "note": "Pâte généralement au blé et garniture souvent au fromage."
+  },
+  "burger": {
+    "allergens": ["Blé / céréales contenant du gluten", "Sésame"],
+    "note": "Pain burger souvent au blé avec graines de sésame ; sauces variables."
+  },
+  "croissant": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait", "Œufs"],
+    "note": "Viennoiserie feuilletée classique au blé, beurre et parfois dorure à l'œuf."
+  },
+  "brioche": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait", "Œufs"],
+    "note": "Pâte enrichie traditionnellement au beurre, lait et œufs."
+  },
+  "crepe": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait", "Œufs"],
+    "note": "Pâte à crêpe classique au blé, lait et œufs."
+  },
+  "crêpe": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait", "Œufs"],
+    "note": "Pâte à crêpe classique au blé, lait et œufs."
+  },
+  "quiche": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait", "Œufs"],
+    "note": "Préparation classique avec pâte au blé, crème/lait et œufs."
+  },
+  "tiramisu": {
+    "allergens": ["Lait", "Œufs", "Blé / céréales contenant du gluten"],
+    "note": "Souvent préparé avec mascarpone, œufs et biscuits au blé."
+  },
+  "macaron": {
+    "allergens": ["Fruits à coque", "Œufs"],
+    "note": "Traditionnellement à base de poudre d'amandes et blanc d'œuf."
+  },
+  "tempura": {
+    "allergens": ["Blé / céréales contenant du gluten", "Œufs"],
+    "note": "Pâte à friture contenant fréquemment farine de blé et œuf."
+  },
+  "ramen": {
+    "allergens": ["Blé / céréales contenant du gluten", "Soja", "Œufs"],
+    "note": "Nouilles de blé et bouillon contenant souvent soja ; garniture œuf fréquente."
+  },
+  "pad thai": {
+    "allergens": ["Arachides", "Poissons", "Œufs"],
+    "note": "Souvent servi avec cacahuètes, sauce poisson et œuf."
+  },
+  "houmous": {
+    "allergens": ["Sésame"],
+    "note": "Recette traditionnelle généralement préparée avec tahini (sésame)."
+  },
+  "hummus": {
+    "allergens": ["Sésame"],
+    "note": "Recette traditionnelle généralement préparée avec tahini (sésame)."
+  },
+  "baba ganoush": {
+    "allergens": ["Sésame"],
+    "note": "Souvent préparé avec du tahini (sésame)."
+  },
+  "falafel": {
+    "allergens": ["Sésame"],
+    "note": "Souvent accompagné de sauce tahini ou graines de sésame."
+  },
+  "pastilla": {
+    "allergens": ["Fruits à coque", "Blé / céréales contenant du gluten", "Œufs"],
+    "note": "Pastilla marocaine traditionnelle souvent aux amandes, feuille de brick (blé) et œufs."
+  },
+  "bastilla": {
+    "allergens": ["Fruits à coque", "Blé / céréales contenant du gluten", "Œufs"],
+    "note": "Bastilla marocaine traditionnelle souvent aux amandes, blé et œufs."
+  },
+  "amlou": {
+    "allergens": ["Fruits à coque", "Arachides"],
+    "note": "Pâte marocaine traditionnellement à l'amande (parfois mélangée à l'arachide)."
+  },
+  "chebakia": {
+    "allergens": ["Blé / céréales contenant du gluten", "Sésame", "Fruits à coque"],
+    "note": "Pâtisserie marocaine traditionnelle au blé, sésame et amandes."
+  },
+  "sellou": {
+    "allergens": ["Blé / céréales contenant du gluten", "Sésame", "Fruits à coque"],
+    "note": "Préparation traditionnelle à la farine grillée, sésame et amandes."
+  },
+  "msemen": {
+    "allergens": ["Blé / céréales contenant du gluten"],
+    "note": "Crêpe feuilletée marocaine à base de farine/semoule de blé."
+  },
+  "harira": {
+    "allergens": ["Blé / céréales contenant du gluten", "Céleri"],
+    "note": "Soupe traditionnelle souvent liée à la farine de blé et aromatisée au céleri."
+  },
+  "baghrir": {
+    "allergens": ["Blé / céréales contenant du gluten"],
+    "note": "Crêpe marocaine traditionnellement à la semoule/farine de blé."
+  },
+  "sauce cesar": {
+    "allergens": ["Œufs", "Lait", "Poissons"],
+    "note": "Recette classique pouvant contenir œuf, parmesan et anchois."
+  },
+  "sauce césar": {
+    "allergens": ["Œufs", "Lait", "Poissons"],
+    "note": "Recette classique pouvant contenir œuf, parmesan et anchois."
+  },
+  "caesar dressing": {
+    "allergens": ["Œufs", "Lait", "Poissons"],
+    "note": "Often includes egg, parmesan, and anchovies."
+  },
+  "vinaigrette": {
+    "allergens": ["Moutarde", "Sulfites"],
+    "note": "Souvent préparée avec moutarde et vinaigre pouvant contenir des sulfites."
+  },
+  "sauce tartare": {
+    "allergens": ["Œufs", "Moutarde"],
+    "note": "Base mayonnaise classique à l'œuf et moutarde."
+  },
+  "naan": {
+    "allergens": ["Blé / céréales contenant du gluten", "Lait"],
+    "note": "Pain traditionnel souvent à la farine de blé et yaourt/beurre."
+  },
+  "gratin": {
+    "allergens": ["Lait"],
+    "note": "Plat généralement gratiné au fromage, crème ou beurre."
+  }
+}

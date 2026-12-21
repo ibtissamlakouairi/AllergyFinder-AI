@@ -1,0 +1,7 @@
+[
+  {"id": "demo-1", "name": "Restaurant Démo A", "bearing": 32, "fraction": 0.14, "cuisine": "Marocaine"},
+  {"id": "demo-2", "name": "Restaurant Démo B", "bearing": 116, "fraction": 0.28, "cuisine": "Italienne"},
+  {"id": "demo-3", "name": "Restaurant Démo C", "bearing": 218, "fraction": 0.45, "cuisine": "Méditerranéenne"},
+  {"id": "demo-4", "name": "Restaurant Démo D", "bearing": 300, "fraction": 0.62, "cuisine": "Végétarienne"},
+  {"id": "demo-5", "name": "Restaurant Démo E", "bearing": 75, "fraction": 0.81, "cuisine": "Internationale"}
+]

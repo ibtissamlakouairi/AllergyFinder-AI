@@ -1,0 +1,28 @@
+{
+  "demo-1": [
+    {"plat": "Tajine de poulet", "description": "Poulet, citron, olives, oignons et beurre."},
+    {"plat": "Salade de carottes", "description": "Carottes, cumin, huile d'olive et persil."},
+    {"plat": "Dessert maison", "description": "Composition non précisée."}
+  ],
+  "demo-2": [
+    {"plat": "Pizza mozzarella", "description": "Farine de blé, tomates, mozzarella et basilic."},
+    {"plat": "Pâtes pesto", "description": "Pâtes au blé, parmesan, basilic, noix de cajou."},
+    {"plat": "Sorbet citron", "description": "Citron et sucre. Peut contenir des traces de lait."}
+  ],
+  "demo-3": [
+    {"plat": "Poisson grillé", "description": "Saumon, citron, herbes et huile d'olive."},
+    {"plat": "Houmous", "description": "Pois chiches, tahini, citron et ail."},
+    {"plat": "Salade du chef", "description": "Sauce maison, composition inconnue."}
+  ],
+  "demo-4": [
+    {"plat": "Bowl de légumes", "description": "Riz, légumes rôtis, sauce au soja et sésame."},
+    {"plat": "Curry végétal", "description": "Légumes, lait de coco et riz. Traces possibles d'arachides."},
+    {"plat": "Compote", "description": "Pommes, cannelle et sucre."}
+  ],
+  "demo-5": [
+    {"plat": "Burger", "description": "Pain au blé, viande, fromage et moutarde."},
+    {"plat": "Salade estivale", "description": "Laitue, tomates et vinaigrette."},
+    {"plat": "Gâteau au chocolat", "description": "Œufs, farine de blé, chocolat et amandes."},
+    {"plat": "Boisson fraîche", "description": "Sans lait annoncé ; composition et préparation non vérifiées."}
+  ]
+}
